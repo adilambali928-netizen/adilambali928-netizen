@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<# 👋 Hi there, I'm [Your Name]
+<# 👋 Hi there, I'm adil
 
 🚀 Welcome to my GitHub profile!  
 I'm passionate about building, learning, and sharing knowledge through code.
